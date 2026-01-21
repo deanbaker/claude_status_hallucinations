@@ -63,6 +63,10 @@ cargo test
 - `serde` / `serde_json` - JSON parsing
 - `git2` - Native git integration
 
+## Cost
+
+This project cost **$7.0658** in AI credits to develop (Claude Opus 4.5).
+
 ## License
 
-MIT
+[Unlicense](https://unlicense.org/) - Public Domain
